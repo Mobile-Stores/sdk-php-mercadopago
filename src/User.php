@@ -9,9 +9,6 @@ use MercadoPago\Exceptions\MercadoPagoException;
 
 class User extends MercadoPagoController{
     
-    /**
-     * Dados da conta vinculada (usa o token definido em setToken).
-     */
     public function details(){
         try{
             $response = $this->http->get('users/me', [
