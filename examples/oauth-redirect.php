@@ -7,7 +7,7 @@ require __DIR__ . "/../vendor/autoload.php";
 
 session_start();
 
-$oauth = new \MercadoPagoWebflix\OAuth();
+$oauth = new \MercadoPago\OAuth();
 
 $oauth->setClientId('APP_ID')
       ->setRedirectUri('https://seudominio.com.br/mercadopago/callback');

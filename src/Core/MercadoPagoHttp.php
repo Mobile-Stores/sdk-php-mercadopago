@@ -1,6 +1,6 @@
 <?php
 
-namespace MercadoPagoWebflix\Core;
+namespace MercadoPago\Core;
 
 use GuzzleHttp\Client;
 

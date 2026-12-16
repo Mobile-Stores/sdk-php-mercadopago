@@ -7,7 +7,7 @@ require __DIR__ . "/../vendor/autoload.php";
 
 session_start();
 
-$oauth = new \MercadoPagoWebflix\OAuth();
+$oauth = new \MercadoPago\OAuth();
 
 $oauth->setClientId('APP_ID')
       ->setClientSecret('CLIENT_SECRET')
@@ -24,17 +24,17 @@ try{
     $token = $oauth->obterToken($_GET['code'], $_SESSION['mp_code_verifier'] ?? null, false);
 
     // salvar (criptografados): access_token, refresh_token, user_id, expires_in
-    \MercadoPagoWebflix\Helper\MercadoPagoHelper::dump($token);
+    \MercadoPago\Helper\MercadoPagoHelper::dump($token);
 
     // dados da conta vinculada
     $oauth->setToken($token->access_token);
-    \MercadoPagoWebflix\Helper\MercadoPagoHelper::dump($oauth->usuario());
+    \MercadoPago\Helper\MercadoPagoHelper::dump($oauth->usuario());
 
     // renovação (job/fila antes do expires_in)
     // $novo = $oauth->renovarToken($token->refresh_token);
 
-} catch (\MercadoPagoWebflix\Exceptions\MercadoPagoException $ex) {
+} catch (\MercadoPago\Exceptions\MercadoPagoException $ex) {
 
-    \MercadoPagoWebflix\Helper\MercadoPagoHelper::dump($ex);
+    \MercadoPago\Helper\MercadoPagoHelper::dump($ex);
 
 }

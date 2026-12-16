@@ -1,6 +1,6 @@
 <?php
 
-namespace MercadoPagoWebflix\Helper;
+namespace MercadoPago\Helper;
 
 class MercadoPagoHelper {
 

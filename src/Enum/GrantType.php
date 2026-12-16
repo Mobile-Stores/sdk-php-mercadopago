@@ -1,6 +1,6 @@
 <?php
 
-namespace MercadoPagoWebflix\Enum;
+namespace MercadoPago\Enum;
 
 class GrantType {
     const AUTHORIZATION_CODE = 'authorization_code';

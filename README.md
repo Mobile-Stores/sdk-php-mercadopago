@@ -14,7 +14,7 @@ composer require webflixtec/sdk-php-mercadopago
 ### 1. Redirecionar o vendedor para autorizar
 
 ```php
-$oauth = new \MercadoPagoWebflix\OAuth();
+$oauth = new \MercadoPago\OAuth();
 
 $oauth->setClientId('APP_ID')
       ->setRedirectUri('https://seudominio.com.br/mercadopago/callback');
@@ -70,4 +70,4 @@ $oauth->usuario();
 
 ## Exceções
 
-Todas as falhas lançam `MercadoPagoWebflix\Exceptions\MercadoPagoException`.
+Todas as falhas lançam `MercadoPago\Exceptions\MercadoPagoException`.

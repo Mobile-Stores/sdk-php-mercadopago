@@ -1,6 +1,6 @@
 <?php
 
-namespace MercadoPagoWebflix\Exceptions;
+namespace MercadoPago\Exceptions;
 
 use Exception;
 use GuzzleHttp\Exception\RequestException;
