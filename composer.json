@@ -1,0 +1,30 @@
+{
+    "name": "webflixtec/sdk-php-mercadopago",
+    "description": "SDK das APIs Mercado Pago (OAuth 2.0 e contas vinculadas)",
+    "keywords": ["api", "library", "psr-4", "mercadopago", "oauth", "sdk"],
+    "homepage": "https://github.com/Webflix-Tecnologia/sdk-php-mercadopago",
+    "type": "library",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Weslley Ceresa",
+            "email": "webflix.tecnologia@gmail.com",
+            "homepage": "https://www.webflix.tec.br"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7"
+    },
+    "autoload": {
+        "psr-4": {
+            "MercadoPagoWebflix\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": []
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
