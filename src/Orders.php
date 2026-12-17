@@ -111,4 +111,30 @@ class Orders extends MercadoPagoController{
         }
     }
     
+    public function generateCartToken(array $data) {
+        if(!$this->publicKey){
+            throw MercadoPagoException::fromObjectMessage("Informe a publicKey para gerar o token do cartão", 404);
+        }
+        
+        try{
+            $response = $this->http->post('v1/card_tokens', [
+                'query' => [
+                    'public_key' => $this->publicKey,
+                ],
+                'json' => $data,
+            ]);
+
+            $body = (string)$response->getBody();
+
+            return json_decode($body);
+
+        } catch (RequestException $ex) {
+
+            throw MercadoPagoException::fromGuzzleException($ex);
+
+        } catch (Exception $ex) {
+            throw new MercadoPagoException($ex);
+        }
+    }
+    
 }
